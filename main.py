@@ -27,4 +27,4 @@ def send_otp(payload: OtpRequest):
         crawler.sendOtp(payload.phoneNumber, payload.message)
         return {"status": "OTP sent"}
     except Exception as e:
-        raise HTTPException(status_code=500, detail="Failed to send OTP")
+        raise HTTPException(status_code=500, detail=f"{e}")
