@@ -1,3 +1,2 @@
-2026/03/17-11:18:26.884 ddc Reusing MANIFEST C:\Users\USER\PycharmProjects\WhatsAppBot\whatsapp_session\Default\Service Worker\Database/MANIFEST-000001
-2026/03/17-11:18:26.885 ddc Recovering log #3
-2026/03/17-11:18:26.887 ddc Reusing old log C:\Users\USER\PycharmProjects\WhatsAppBot\whatsapp_session\Default\Service Worker\Database/000003.log 
+2026/03/17-13:06:41.056 700 Creating DB C:\Users\USER\PycharmProjects\WhatsAppBot\whatsapp_session\Default\Service Worker\Database since it was missing.
+2026/03/17-13:06:41.065 700 Reusing MANIFEST C:\Users\USER\PycharmProjects\WhatsAppBot\whatsapp_session\Default\Service Worker\Database/MANIFEST-000001

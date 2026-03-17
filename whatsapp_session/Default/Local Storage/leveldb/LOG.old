@@ -1,6 +1,2 @@
-2026/03/17-11:18:26.998 5040 Reusing MANIFEST C:\Users\USER\PycharmProjects\WhatsAppBot\whatsapp_session\Default\Local Storage\leveldb/MANIFEST-000001
-2026/03/17-11:18:27.010 5040 Recovering log #16
-2026/03/17-11:18:27.016 5040 Reusing old log C:\Users\USER\PycharmProjects\WhatsAppBot\whatsapp_session\Default\Local Storage\leveldb/000016.log 
-2026/03/17-11:18:49.035 4f30 Level-0 table #21: started
-2026/03/17-11:18:49.049 4f30 Level-0 table #21: 14685 bytes OK
-2026/03/17-11:18:49.053 4f30 Delete type=0 #16
+2026/03/17-13:06:27.454 4cf4 Creating DB C:\Users\USER\PycharmProjects\WhatsAppBot\whatsapp_session\Default\Local Storage\leveldb since it was missing.
+2026/03/17-13:06:27.494 4cf4 Reusing MANIFEST C:\Users\USER\PycharmProjects\WhatsAppBot\whatsapp_session\Default\Local Storage\leveldb/MANIFEST-000001

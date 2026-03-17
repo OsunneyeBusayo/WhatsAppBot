@@ -1,3 +1,2 @@
-2026/03/17-11:18:27.306 39b4 Reusing MANIFEST C:\Users\USER\PycharmProjects\WhatsAppBot\whatsapp_session\Default\shared_proto_db/MANIFEST-000001
-2026/03/17-11:18:27.307 39b4 Recovering log #4
-2026/03/17-11:18:27.308 39b4 Reusing old log C:\Users\USER\PycharmProjects\WhatsAppBot\whatsapp_session\Default\shared_proto_db/000004.log 
+2026/03/17-13:06:27.896 5424 Creating DB C:\Users\USER\PycharmProjects\WhatsAppBot\whatsapp_session\Default\shared_proto_db since it was missing.
+2026/03/17-13:06:27.904 5424 Reusing MANIFEST C:\Users\USER\PycharmProjects\WhatsAppBot\whatsapp_session\Default\shared_proto_db/MANIFEST-000001
