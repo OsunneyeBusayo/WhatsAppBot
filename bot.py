@@ -33,7 +33,15 @@ class InitBot:
 
         options.add_experimental_option("prefs", prefs)
 
+        options.add_experimental_option("excludeSwitches", ["enable-automation"])
+        options.add_experimental_option("useAutomationExtension", False)
+
         self.driver = webdriver.Chrome(options=options)
+
+        # Mask webdriver property
+        self.driver.execute_cdp_cmd("Page.addScriptToEvaluateOnNewDocument", {
+            "source": "Object.defineProperty(navigator, 'webdriver', {get: () => undefined})"
+        })
         self.driver.get("https://web.whatsapp.com")
         self.display = Display(visible=0, size=(1280, 800))
         self.display.start()
