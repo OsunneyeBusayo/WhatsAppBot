@@ -7,6 +7,7 @@ from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.common.by import By
+from pyvirtualdisplay import Display
 
 class InitBot:
     def __init__(self):
@@ -34,6 +35,8 @@ class InitBot:
 
         self.driver = webdriver.Chrome(options=options)
         self.driver.get("https://web.whatsapp.com")
+        self.display = Display(visible=0, size=(1280, 800))
+        self.display.start()
 
         # Wait for QR code or main chat UI to load
         WebDriverWait(self.driver, 60).until(
@@ -54,6 +57,11 @@ class InitBot:
                  '//*[@id="app"]/div/div/div[3]/div/div[3]/div[1]/div/span/div/span/div/header/div/span/div/div/span/button/div/div/div[1]/span')
             )
         ).click()
+
+    def quit(self):
+        self.driver.quit()
+        self.display.stop()
+
     def sendOtp(self, phoneNumber:str,Otp:str):
         message = f"Your Election OTP is '{Otp}' It is valid for only 5 mins\n This is a no reply number"
         number_input = WebDriverWait(self.driver, 60).until(
@@ -85,7 +93,7 @@ class InitBot:
             )
         ).click()
         time.sleep(5)
-        self.driver.quit()
+        self.quit()
 
 
 
@@ -93,4 +101,4 @@ class InitBot:
 if __name__ == "__main__":
     bot = InitBot()
     bot.sendOtp("09131809066","Hi busayo")
-    bot.driver.quit()
+    bot.quit()
