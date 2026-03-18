@@ -22,9 +22,14 @@ def root():
 
 @app.post("/send-otp")
 def send_otp(payload: OtpRequest):
+    print("Incoming request:", OtpRequest)
     try:
         crawler = bot.InitBot()
         crawler.sendOtp(payload.phoneNumber, payload.message)
         return {"status": "OTP sent"}
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"{e}")
+def normalize_number(number: str):
+    if number.startswith("+234"):
+        return "0" + number[4:]
+    return number

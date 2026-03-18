@@ -93,5 +93,4 @@ class InitBot:
 if __name__ == "__main__":
     bot = InitBot()
     bot.sendOtp("09131809066","Hi busayo")
-    input("Enter to continue")
     bot.driver.quit()

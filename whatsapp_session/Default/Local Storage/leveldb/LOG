@@ -1,0 +1,13 @@
+2026/03/18-14:09:51.539 624c Reusing MANIFEST C:\Users\USER\PycharmProjects\WhatsAppBot\whatsapp_session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/18-14:09:51.569 624c Recovering log #11
+2026/03/18-14:09:51.569 624c Level-0 table #14: started
+2026/03/18-14:09:51.612 624c Level-0 table #14: 17026 bytes OK
+2026/03/18-14:09:51.806 624c Delete type=0 #11
+2026/03/18-14:09:51.897 655c Compacting 4@0 + 0@1 files
+2026/03/18-14:09:51.971 655c Generated table #16@0: 134 keys, 8787 bytes
+2026/03/18-14:09:51.972 655c Compacted 4@0 + 0@1 files => 8787 bytes
+2026/03/18-14:09:51.981 655c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/18-14:09:51.985 655c Delete type=2 #7
+2026/03/18-14:09:51.986 655c Delete type=2 #9
+2026/03/18-14:09:51.986 655c Delete type=2 #12
+2026/03/18-14:09:51.987 655c Delete type=2 #14
