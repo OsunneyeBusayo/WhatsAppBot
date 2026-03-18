@@ -11,7 +11,7 @@ from selenium.webdriver.common.by import By
 class InitBot:
     def __init__(self):
         options = Options()
-        #options.binary_location = "/opt/render/project/.render/chrome/opt/google/chrome/google-chrome"
+        options.binary_location = "/opt/render/project/.render/chrome/opt/google/chrome/google-chrome"
         options.add_argument("--remote-allow-origins=*")
         options.add_argument(f"user-data-dir={os.path.abspath('whatsapp_session')}")
         options.add_argument("--disable-notifications")
